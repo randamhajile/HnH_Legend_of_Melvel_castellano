@@ -12,4 +12,4 @@ Este juego salió para MSX2 en dos ediciones, una que necesitaba Kanji-ROM y otr
 | **Otros textos** | Los textos aparecen completos, con todos sus kanjis. | Los textos aparecen más resumidos, con menos kanjis. |
 
 ## Fuentes
-- [Hadou no Hyouteki version differences - MSX Resource Center](https://www.amusement-center.com/project/egg/music/?product_id=5354)](https://www.msx.org/forum/msx-talk/software/hadou-no-hyouteki-version-differences)
+- [Hadou no Hyouteki version differences - MSX Resource Center](https://www.msx.org/forum/msx-talk/software/hadou-no-hyouteki-version-differences)
