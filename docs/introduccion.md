@@ -1,4 +1,4 @@
-Prólogo
+# Prólogo
 
 El protagonista, Shiro Kusanagi, es un periodista con un don especial para conseguir primicias que dejan boquiabiertos incluso a los veteranos más curtidos. Se dice que allá donde va, seguro que surge una noticia, lo que da fe de su asombrosa intuición. Corren rumores de que está poseído por un espíritu y de que esta conexión sobrenatural acabará provocando su muerte a manos de esa entidad. Quizá por eso, todo su sueldo se esfuma en la vida nocturna iluminada por neones, aunque nunca ha recurrido a pedir préstamos con altos intereses. Huelga decir que tener novia es algo totalmente imposible. Entonces, una noche, ocurrió algo extraño. Una adivina pronunció una profecía que caló hondo en su mente nublada por el alcohol, aunque se quedó dormido antes incluso de poder empezar a asimilarla. No podía ni imaginar que esas palabras proféticas eran idénticas a un pasaje de *La leyenda de la luz y la oscuridad*.
 
