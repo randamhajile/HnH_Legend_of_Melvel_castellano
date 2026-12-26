@@ -63,7 +63,7 @@ Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony H
 ## Créditos
 
 * **Juego original:** 波動の標的 Legend of the Melvel (Hadou no hyouteki: Legend of the Melvel), Soft Studio Wing, 1988.
-* **Traducción inicial y corrección de bugs:** Claude.
+* **Traducción inicial, ingeniería inversa y corrección de bugs:** Claude.
 * **Traducción final, revisión y edición:** randamhajile.
 * **Imágenes de carátula:** Escaneos obtenidos con fines informativos y de preservación cultural a través de [Generation MSX (generation-msx.nl)]([https://gamepres.org](https://generation-msx.nl/)).
 * **Licencia:** Este es un proyecto de traducción realizado por fans sin ánimo de lucro. No se distribuye ningún archivo original del juego; para aplicar el parche es necesario disponer de una copia legítima del mismo.
