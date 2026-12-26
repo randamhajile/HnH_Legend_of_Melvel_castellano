@@ -10,3 +10,6 @@ Este juego salió para MSX2 en dos ediciones, una que necesitaba Kanji-ROM y otr
 | **Efectos en títulos** | Los títulos de cada capítulo aparecen con **animación y sonido de máquina de escribir**. | Se elimina el efecto progresivo y el sonido de tecleo en los títulos de capítulo. |
 | **Texto del prólogo** | Sitúa la historia inicialmente en **`"199X年 新宿"`** (Año 199X, Shinjuku). | Cambia el texto introductorio a **`"1999 東京"`** (1999 Tokio). |
 | **Otros textos** | Los textos aparecen completos, con todos sus kanjis. | Los textos aparecen más resumidos, con menos kanjis. |
+
+## Fuentes
+- [Hadou no Hyouteki version differences - MSX Resource Center](https://www.amusement-center.com/project/egg/music/?product_id=5354)](https://www.msx.org/forum/msx-talk/software/hadou-no-hyouteki-version-differences)
