@@ -10,8 +10,8 @@ Este juego salió para MSX2 en dos ediciones, una que necesitaba Kanji-ROM y otr
 | **Texto del prólogo** | Sitúa la historia inicialmente en **`"199X年 新宿"`** (Año 199X, Shinjuku). | Cambia el texto introductorio a **`"1999 東京"`** (1999 Tokio). |
 | **Otros textos** | Los textos aparecen completos, con todos sus kanjis. | Los textos aparecen más resumidos, con menos kanjis. |
 
-## Fuentes
-- [Hadou no Hyouteki version differences - MSX Resource Center](https://www.msx.org/forum/msx-talk/software/hadou-no-hyouteki-version-differences)
-
 # Apariciones de personajes de *La leyenda de la luz y la oscuridad*
 En *El objetivo del aura* aparecen dos viejos conocidos de *La leyenda de la luz y la oscuridad*, Murakami y Shiratori, pero **no** son los mismos personajes; más bien son versiones alternativas. 
+
+## Fuentes
+- [Hadou no Hyouteki version differences - MSX Resource Center](https://www.msx.org/forum/msx-talk/software/hadou-no-hyouteki-version-differences)
