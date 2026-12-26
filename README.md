@@ -14,10 +14,10 @@ En Japón salieron dos versiones de este juego para MSX2: una que requería tene
 ## Capturas
 | | |
 |---|---|
-| ![Pantalla de título](images/titulo.png) | ![Primera aparición de Hyakki](capturas/captura_2.png) |
-| Pantalla de título | Primera aparición de Hyakki |
-| ![Espacio en rojo](capturas/captura_3.png) | ![Belgarder](capturas/captura_4.png) |
-| Espacio en rojo | Belgarder |
+| ![Pantalla de título](images/titulo.png) | ![La torre negra](images/torre.png) |
+| Pantalla de título | La torre negra |
+| ![Matanza de la secta Mesías](capturas/secta.png) | ![Belgarder](capturas/captura_4.png) |
+| Matanza de la secta Mesías | Belgarder |
 
 ## Qué necesitas
 
