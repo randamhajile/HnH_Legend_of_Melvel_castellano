@@ -1,5 +1,5 @@
 # *El objetivo del aura - La leyenda de Melvel* en castellano (MSX)
-Traducción completa no oficial al castellano del juego *Hadou no Hyouteki: legend of the Melvel* (Soft Studio WING, 1989) para MSX2, que salió formato de 4 disquetes de 3,5 de doble densidad (720 KB). Dicho juego es un *Adventure Game*, tal como se definía en la época.
+Traducción completa no oficial al castellano del juego *Hadou no Hyouteki: Legend of the Melvel* (Soft Studio WING, 1989) para MSX2, que salió formato de 4 disquetes de 3,5 de doble densidad (720 KB). Dicho juego es un *Adventure Game*, tal como se definía en la época.
 
 El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo. Se ha probado su funcionamiento en el emulador openMSX con un Sony HB-F1XD (MSX2 japonés).
 
@@ -14,7 +14,7 @@ En Japón salieron dos versiones de este juego para MSX2: una que requería tene
 ## Capturas
 | | |
 |---|---|
-| ![Pantalla de título](capturas/captura_1.png) | ![Primera aparición de Hyakki](capturas/captura_2.png) |
+| ![Pantalla de título](images/titulo.png) | ![Primera aparición de Hyakki](capturas/captura_2.png) |
 | Pantalla de título | Primera aparición de Hyakki |
 | ![Espacio en rojo](capturas/captura_3.png) | ![Belgarder](capturas/captura_4.png) |
 | Espacio en rojo | Belgarder |
