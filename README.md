@@ -16,8 +16,8 @@ En Japón salieron dos versiones de este juego para MSX2: una que requería tene
 |---|---|
 | ![Pantalla de título](images/titulo.png) | ![La torre negra](images/torre.png) |
 | Pantalla de título | La torre negra |
-| ![Matanza de la secta Mesías](capturas/secta.png) | ![Belgarder](capturas/captura_4.png) |
-| Matanza de la secta Mesías | Belgarder |
+| ![Matanza de la secta Mesías](images/secta.png) | ![Esqueleto viviente](images/esqueleto.png) |
+| Matanza de la secta Mesías | Esqueleto viviente |
 
 ## Qué necesitas
 
@@ -44,10 +44,10 @@ El resultado debe ser este:
 
 | Nombre del disco | Tamaño | CRC32 | MD5 | SHA-1 |
 | --- | --- | --- | --- | --- |
-| `Main Disk` | 737 280 bytes | `bb85f698` | `65fafdcbf98b798937fbb8bc91727366` | `8f70fce76efa99e8bf8569b9515f345f16bbfcc4` |
-| `Graphic Disk no. 1` | 737 280 bytes | `d5943195` | `a871d66d5912c521920c4070c8d814f4` | `23db80304f335d02a948b23e5610a5abb2616511` |
-| `Graphic Disk no. 2` | 737 280 bytes | `be3c770e` | `8087fa97c6f115d6691fa908bfbf4cba` | `53798a7fba12457f6be930175705d87ed1f190ad` |
-| `Graphic Disk no. 3` | 737 280 bytes | `bffde901` | `1341c3e2cef193047c186980880d2bbc` | `bef86778efdaa84d38e9a2f94c58857ed36000de` |
+| `HnH_Legend_of_Melvel_ES_Main_Disk.dsk` | 737 280 bytes | `bb85f698` | `65fafdcbf98b798937fbb8bc91727366` | `8f70fce76efa99e8bf8569b9515f345f16bbfcc4` |
+| `HnH_Legend_of_Melvel_ES_Graphic_Disk_1.dsk` | 737 280 bytes | `d5943195` | `a871d66d5912c521920c4070c8d814f4` | `23db80304f335d02a948b23e5610a5abb2616511` |
+| `HnH_Legend_of_Melvel_ES_Graphic_Disk_2.dsk` | 737 280 bytes | `be3c770e` | `8087fa97c6f115d6691fa908bfbf4cba` | `53798a7fba12457f6be930175705d87ed1f190ad` |
+| `HnH_Legend_of_Melvel_ES_Graphic_Disk_3.dsk` | 737 280 bytes | `bffde901` | `1341c3e2cef193047c186980880d2bbc` | `bef86778efdaa84d38e9a2f94c58857ed36000de` |
 
 ## Qué hay en el repositorio
 
