@@ -12,3 +12,6 @@ Este juego salió para MSX2 en dos ediciones, una que necesitaba Kanji-ROM y otr
 
 ## Fuentes
 - [Hadou no Hyouteki version differences - MSX Resource Center](https://www.msx.org/forum/msx-talk/software/hadou-no-hyouteki-version-differences)
+
+# Apariciones de personajes de *La leyenda de la luz y la oscuridad*
+En *El objetivo del aura* aparecen dos viejos conocidos de *La leyenda de la luz y la oscuridad*, Murakami y Shiratori, pero **no** son los mismos personajes; más bien son versiones alternativas. 
