@@ -1,7 +1,5 @@
 # Fallos corregidos
 
-Traducción al castellano de **Hadou no Hyouteki – Legend of the Melvel** (MSX2, Soft Studio WING, 1988), versión con Kanji ROM, en 4 discos: *Main Disk* y *Graphic Disk No. 1, 2 y 3*.
-
 Además de traducir los textos, la traducción corrige varios fallos del juego original y mejora la legibilidad en algunos puntos.
 
 ## Fallos del juego original
