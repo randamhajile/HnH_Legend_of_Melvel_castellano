@@ -8,8 +8,8 @@ En Japón salieron dos versiones de este juego para MSX2: una que requería tene
 ## Portadas
 | | |
 |---|---|
-| ![Pantalla de título](images/cover.jpg) |
-| Portada del juego | 
+| ![Portada](images/cover.jpg) | ![Portada](images/cover2.jpg) |
+| Portada del juego en la versión con Kanji-ROM | Portada del juego en la versión sin Kanji-ROM | 
 
 ## Capturas
 | | |
