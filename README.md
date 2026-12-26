@@ -1,7 +1,7 @@
 # Parche de traducción al castellano de *Hadou no hyouteki - Legend of the Melvel (El objetivo del aura - La leyenda de Melvel)* (MSX2)
 
 > [!NOTE]
-> **Aviso de contenido (+18)**
+> **Aviso de contenido**
 > El juego original *Hadou no hyouteki - Legend of the Melvel* contiene escenas puntuales con desnudos. Esta traducción respeta el guion original y puede incluir referencias o diálogos relacionados con dichas escenas.
 
 Traducción completa no oficial al castellano del juego *Hadou no Hyouteki: Legend of the Melvel* (Soft Studio WING, 1989) para MSX2, que salió en formato de 4 disquetes de 3,5 pulgadas de doble densidad (720 KB). Dicho juego es un *Chōhen Adventure Game* (aventura gráfica completa), tal como queda indicado en la portada del juego.
