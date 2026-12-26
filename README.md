@@ -27,25 +27,27 @@ Como ya se ha indicado más arriba, se necesita la versión que requiere Kanji-R
 | --- | --- | --- | --- | --- |
 | `Hadou no Hyouteki - Legend of The Melvel (1988)(Soft Studio WING) (Main Disk).dsk` | 737 280 bytes | `d5b0b144` | `bfdbe48ca4ffff18cf7a4bd82876a84e` | `df447391cc7bd3d1d5eac7b974a2b3884ed403ed` |
 | `Hadou no Hyouteki - Legend of The Melvel (1988)(Soft Studio WING) (Graphic no.1).dsk` | 737 280 bytes | `acffd783` | `fb998bb8e125a3fac31b2dd1c0d02960` | `bf87b3936224d43d972306e6615d23c0785aa232` |
+| `Hadou no Hyouteki - Legend of The Melvel (1988)(Soft Studio WING) (Graphic no.2).dsk` | 737 280 bytes | `ed81923c` | `3242ee81f403841c152ae957bee8cdaf` | `13740e597a98975b203c60034d119e436af4d15c` |
+| `Hadou no Hyouteki - Legend of The Melvel (1988)(Soft Studio WING) (Graphic no.3).dsk` | 737 280 bytes | `156afbec` | `d1847f6cbaa33549d9de7807e9fc1fb4` | `82eaf1f4cf548ea0b4e12d43801de0d5e011eecd` |
 
-El parche es [`releases/SKD_Hyakki_ES_v1.0.ips`](releases/SKD_Hyakki_ES_v1.0.ips), también disponible en la página de la release v1.0.
+El parche es [`releases/HnH_Legend_of_Melvel_ES_v1.0.zip`](releases/HnH_Legend_of_Melvel_ES_v1.0.zip), también disponible en la página de la release v1.0.
 
 ## Cómo aplicar el parche
 
 Elige una de estas formas:
 
 
-**Con Floating IPS o Lunar IPS** (Windows): «Apply Patch», elige el `.ips` y después el DSK en japonés. Trabaja sobre una copia, porque Lunar IPS modifica el fichero elegido.
+**Con Floating IPS o Lunar IPS** (Windows): «Apply Patch», elige el `.ips` y después el DSK correspondiente en japonés. Trabaja sobre una copia, porque Lunar IPS modifica el fichero elegido.
 
 
 El resultado debe ser este:
 
-| | Valor |
-| --- | --- |
-| Tamaño | 737 280 bytes |
-| CRC32 | `7142002c` |
-| MD5 | `617e8ff81543642f2f9f0a15177b8366` |
-| SHA-1 | `152c013a8cbb4efaa21c25f4621356bb71568ee2` |
+| Nombre del disco | Tamaño | CRC32 | MD5 | SHA-1 |
+| --- | --- | --- | --- | --- |
+| `Main Disk` | 737 280 bytes | `bb85f698` | `65fafdcbf98b798937fbb8bc91727366` | `8f70fce76efa99e8bf8569b9515f345f16bbfcc4` |
+| `Graphic Disk no. 1` | 737 280 bytes | `d5943195` | `a871d66d5912c521920c4070c8d814f4` | `23db80304f335d02a948b23e5610a5abb2616511` |
+| `Graphic Disk no. 2` | 737 280 bytes | `be3c770e` | `8087fa97c6f115d6691fa908bfbf4cba` | `53798a7fba12457f6be930175705d87ed1f190ad` |
+| `Graphic Disk no. 3` | 737 280 bytes | `bffde901` | `1341c3e2cef193047c186980880d2bbc` | `bef86778efdaa84d38e9a2f94c58857ed36000de` |
 
 ## Qué hay en el repositorio
 
