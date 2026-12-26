@@ -8,8 +8,8 @@ En Japón salieron dos versiones de este juego para MSX2: una que requería tene
 ## Portadas
 | | |
 |---|---|
-| ![Pantalla de título](capturas/cf_raw20190930-0008.webp) | ![Portada de la edición recopilatoria en formato disquete](capturas/shiro_soshu.png) |
-| Portada del juego en la edición en cinta de cassete | Portada de la edición recopilatoria en formato disquete |
+| ![Pantalla de título](images/cover.jpg) |
+| Portada del juego | 
 
 ## Capturas
 | | |
