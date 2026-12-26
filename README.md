@@ -1,7 +1,7 @@
 # *El objetivo del aura - La leyenda de Melvel* en castellano (MSX2)
 Traducción completa no oficial al castellano del juego *Hadou no Hyouteki: Legend of the Melvel* (Soft Studio WING, 1989) para MSX2, que salió en formato de 4 disquetes de 3,5 pulgadas de doble densidad (720 KB). Dicho juego es un *Adventure Game*, tal como se definía en la época.
 
-El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo. Se ha probado su funcionamiento en el emulador openMSX con un Sony HB-F1XD (MSX2 japonés).
+El repositorio **no incluye el juego**: solo los parches IPS que convierten el juego al idioma castellano, con instrucciones para aplicarlo. Se ha probado su funcionamiento en el emulador openMSX con un Sony HB-F1XD (MSX2 japonés).
 
 En Japón salieron dos versiones de este juego para MSX2: una que requería tener Kanji-ROM (un chip de memoria integrado en algunos modelos MSX que permitía mostrar kanjis en pantalla) para leer los textos, y otra versión que no requería de Kanji-ROM, pero que tenía ciertas carencias respecto a la primera. En este caso se ha usado como base la versión con Kanji-ROM, pero **esta traducción no necesita Kanji-ROM, los textos se pueden leer en cualquier MSX2.**
 
