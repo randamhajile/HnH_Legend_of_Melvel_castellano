@@ -25,8 +25,8 @@ Como ya se ha indicado más arriba, se necesita la versión que requiere Kanji-R
 
 | Nombre habitual | Tamaño | CRC32 | MD5 | SHA-1 |
 | --- | --- | --- | --- | --- |
-| `Hadou no Hyouteki - Legend of The Melvel (1988)(Soft Studio WING) (Main Disk).dsk` | 737 280 bytes | d5b0b144 | bfdbe48ca4ffff18cf7a4bd82876a84e | df447391cc7bd3d1d5eac7b974a2b3884ed403ed |
-
+| `Hadou no Hyouteki - Legend of The Melvel (1988)(Soft Studio WING) (Main Disk).dsk` | 737 280 bytes | `d5b0b144` | `bfdbe48ca4ffff18cf7a4bd82876a84e` | `df447391cc7bd3d1d5eac7b974a2b3884ed403ed` |
+| `Hadou no Hyouteki - Legend of The Melvel (1988)(Soft Studio WING) (Graphic no.1).dsk` | 737 280 bytes | `acffd783` | `fb998bb8e125a3fac31b2dd1c0d02960` | `bf87b3936224d43d972306e6615d23c0785aa232` |
 
 El parche es [`releases/SKD_Hyakki_ES_v1.0.ips`](releases/SKD_Hyakki_ES_v1.0.ips), también disponible en la página de la release v1.0.
 
