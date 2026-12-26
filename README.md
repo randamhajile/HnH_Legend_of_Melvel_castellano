@@ -54,7 +54,7 @@ El resultado debe ser este:
 - `releases/HnH_Legend_of_Melvel_ES_v1.0.zip`: archivo comprimido que contiene cuatro ficheros para los parches en los cuatro discos.
 - `docs/`: solución, notas técnicas y otros datos.
 
-**No se incluyen ni el disquete original ni el traducido.**
+**No se incluyen ni los disquetes originales en japonés ni los traducidos.**
 
 ## Pruebas
 
