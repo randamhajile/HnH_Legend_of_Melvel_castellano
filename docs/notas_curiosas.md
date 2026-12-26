@@ -1,5 +1,4 @@
-# Notas curiosas
-## Diferencias entre versiones
+# Diferencias entre versiones
 Este juego salió para MSX2 en dos ediciones, una que necesitaba Kanji-ROM y otra que no. Indico en la siguiente tabla las diferencias:
 
 | Característica | Edición Inicial (Con Kanji ROM) | Reedición (Sin Kanji ROM / 漢字ROM不要版) |
