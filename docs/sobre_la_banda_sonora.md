@@ -89,4 +89,8 @@ La playlist para MSX2 es:
 | 20 | Fierce Fight 2 | 激闘 2 | 0:37 |
 | 21 | Miyuki's Theme | 美幸のテーマ | 0:52 |
 
+## Fuentes
+- [波動の標的 PC-8801 オリジナル・サウンドトラックス – Project EGG](https://www.amusement-center.com/project/egg/music/?product_id=5449)
+- [波動の標的 MSX オリジナル・サウンドトラックス - Project EGG](https://www.amusement-center.com/project/egg/music/?product_id=5496)
+
 
