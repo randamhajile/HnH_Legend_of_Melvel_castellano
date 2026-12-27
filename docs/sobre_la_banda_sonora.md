@@ -14,7 +14,7 @@
 La playlist de la banda sonora original para PC8801 es la siguiente:
 
 
-| # | Título en Inglés | Título en Japonés | Duración |
+| # | Título en inglés | Título en japonés | Duración |
 | :-: | :--- | :--- | :-: |
 | 01 | Logo | ロゴ | 0:16 |
 | 02 | 19XX Tokyo | 19XX 東京 | 1:50 |
@@ -65,7 +65,7 @@ La playlist de la banda sonora original para PC8801 es la siguiente:
 
 La playlist para MSX2 es:
 
-| # | Título en Inglés | Título en Japonés | Duración |
+| # | Título en inglés | Título en japonés | Duración |
 | :-: | :--- | :--- | :-: |
 | 01 | Logo | ロゴ | 0:17 |
 | 02 | Star of Doom | 破滅の星 | 0:31 |
