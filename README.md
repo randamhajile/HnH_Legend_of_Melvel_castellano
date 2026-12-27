@@ -1,4 +1,4 @@
-# Parche de traducción al castellano de *Hadou no hyouteki - Legend of the Melvel (El objetivo del aura - La leyenda de Melvel)* (MSX2)
+# Traducción al castellano de *Hadou no hyouteki - Legend of the Melvel (El objetivo del aura - La leyenda de Melvel)* (MSX2)
 
 > [!NOTE]
 > **Aviso de contenido**
